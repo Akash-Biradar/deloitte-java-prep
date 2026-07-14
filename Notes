@@ -1,0 +1,215 @@
+How to RUN CMD ::????????????????????
+In 2 Steps :::
+
+For Compile:  javac ClassName + .java 
+EX: javac Demo.java
+
+
+for Run : java ClassName
+EX: java Demo
+-----------------------------------------------------------------------------
+
+What is Java?
+Object-Oriented Programming Language
+Platform Independent (Write Once, Run Anywhere)
+Compiled + Interpreted
+
+Flow:
+
+    .java → javac → .class (bytecode) → JVM runs it
+
+
+2️⃣ JDK vs JRE vs JVM
+Term	Meaning
+JVM	Runs bytecode
+JRE	JVM + Libraries
+JDK	JRE + Development tools
+
+Interview Question:
+👉 Why Java is platform independent?
+Answer: Because it runs on JVM which converts bytecode into machine code based on OS.
+
+
+
+3️⃣ Basic Structure of Java Program
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+
+Breakdown:
+
+public → access modifier
+class → blueprint
+main() → entry point
+String[] args → command line arguments
+
+
+4️⃣ Data Types
+🔹 Primitive (8 types)
+Type	Size	Example
+int	4 bytes	10
+float	4 bytes	10.5f
+double	8 bytes	10.55
+char	2 bytes	'A'
+boolean	1 bit	true/false
+byte	1 byte	
+short	2 bytes	
+long	8 bytes	100L
+🔹 Non-Primitive
+String
+Array
+Class
+Interface
+
+
+5️⃣ Variables
+int age = 20;
+String name = "Akash";
+
+Rules:
+
+Case sensitive
+Cannot start with number
+No special symbols except _ and $
+
+
+
+6️⃣ Type Casting
+Implicit (Widening)
+int a = 10;
+double b = a;
+Explicit (Narrowing)
+double x = 10.5;
+int y = (int)x;
+7️⃣ Operators
+Arithmetic
+/ %
+Relational
+
+== != > < >= <=
+
+Logical
+
+&& || !
+
+
+
+
+8️⃣ Control Statements
+If-Else
+if(age > 18){
+    System.out.println("Adult");
+}else{
+    System.out.println("Minor");
+}
+Switch
+switch(day){
+    case 1: System.out.println("Monday");
+}
+
+
+
+9️⃣ Loops
+For Loop
+for(int i=0; i<5; i++){
+    System.out.println(i);
+}
+While Loop
+while(i<5){
+    i++;
+}
+Do-While
+do{
+   i++;
+}while(i<5);
+
+
+
+🔟 Arrays
+int[] arr = {1,2,3,4};
+System.out.println(arr[0]);
+
+Important:
+
+Fixed size
+Index starts from 0
+
+Interview:
+👉 Difference between Array and ArrayList?
+Array = fixed size
+ArrayList = dynamic size
+
+
+
+1️⃣1️⃣ Strings
+String name = "Akash";
+
+Important:
+
+Immutable (cannot change once created)
+
+Example:
+
+name.concat("Biradar"); // original string not changed
+String vs StringBuilder
+String	StringBuilder
+Immutable	Mutable
+Slow	Fast
+Thread-safe	Not thread-safe
+1️⃣2️⃣ Methods
+public static int add(int a, int b){
+    return a + b;
+}
+
+Parts:
+
+Access modifier
+Return type
+Method name
+Parameters
+
+
+1️⃣3️⃣ Pass by Value
+
+Java is always pass by value.
+
+Even for objects → reference value is passed.
+
+
+
+------------------------------------------------------------------------------------------------------------
+🔥 Important Practice Programs
+
+
+
+
+1 . revesers string - reverse the string characters using reverse for loop + str.charAt()
+
+2 . palindrome - read the string left to right and right to left same - reverse loop + str.equal()
+
+3 . Swap number  swap the a to b And b to a 
+
+4.  Fibonnaci - sum of previous two numbers forloop + c=a+b + seq move forward 3 = 3*2*1
+
+5. Prime Number - it has two factors 1 and itself And reminder == 0 + (n % i == 0) 
+
+6 . Vowels - check the Vowels + charAt() + if == compare to vowels 
+
+Largest in array
+Duplicate in array
+Count vowels
+Pattern printing
+
+
+
+
+
+
+
+
+
+
+
+

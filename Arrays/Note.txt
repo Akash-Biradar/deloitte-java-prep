@@ -1,0 +1,11 @@
+🔑 Most Important Array Functions (for interviews)
+
+| Function                | Use            |
+| ----------------------- | -------------- |
+| `length`                | get array size |
+| `Arrays.sort()`         | sort array     |
+| `Arrays.toString()`     | print array    |
+| `Arrays.binarySearch()` | search element |
+| `Arrays.copyOf()`       | copy array     |
+| `Arrays.fill()`         | fill array     |
+| `Arrays.equals()`       | compare arrays |

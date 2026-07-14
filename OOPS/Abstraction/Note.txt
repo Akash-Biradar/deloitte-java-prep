@@ -1,0 +1,17 @@
+Abstraction is the process of hiding internal implemenation details and showing only essential features to the user 
+
+
+for example - car or bike 
+
+start the car and press accelerator and use braking for stop 
+
+you dont know the how the engine start and how was fule combision happens 
+
+internal details hidden 
+
+
+
+
+You define only method struture implemenation given by child class 
+
+Foucus on what to do , not how it works 

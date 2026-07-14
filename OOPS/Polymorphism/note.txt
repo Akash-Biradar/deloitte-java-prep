@@ -1,0 +1,19 @@
+Polymorphism means - "one THING , MANY FROMS"
+
+it allows a method or  object to behave diffrently in diffrent situations 
+
+
+same person  diffrently behaviors
+
+ex - one person AT home - son and AT office - employee ,AT college - Student 
+
+
+there are two types 
+1. compile-time Polymorphism  - calculator using  add method (same name , but diffrent parameter )
+2. run-time Polymorphism - animal (inheritance ex- parent to child (animal class dog child))
+
+
+why ? 
+
+1.code flexiability 
+2.dynamic behaviors

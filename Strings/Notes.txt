@@ -1,0 +1,19 @@
+STRING : 
+
+string is class and group of characters used store the values with same data type 
+
+
+String Methods:
+
+| Method             | Use                   |
+| ------------------ | --------------------- |
+| length()           | find length           |
+| charAt()           | get character specific index |
+| substring()        | get part of string  2 to 3  |
+| equals()           | compare strings       |
+| equalsIgnoreCase() | compare ignoring case |
+| toUpperCase()      | uppercase             |
+| toLowerCase()      | lowercase             |
+| contains()         | check word exists     |
+| replace()          | replace text   (old , new)       |
+| trim()             | remove spaces   start and end part   |
